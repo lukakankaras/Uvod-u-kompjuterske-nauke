@@ -1,0 +1,17 @@
+	Kreirati klasu Vektor koja kao atribute ima 2 realna broja (float).
+
+	Implementirati:
+
+	Prazni konstruktor
+
+	Konstruktor za postavljanje oba atributa
+
+	Konstruktor koji prima jedan argument i postavlja oba atributa na tu vrijednost
+
+	Metod koji vrace magnitudu (duzinu) vektora
+
+	Metod koji uzima kao parametar drugi Vektor i sabira ga sa Vektorom koji je pozvao metod
+
+	Metod koji kao parametar uzima realan broj i clanove Vektora koji je pozvao metod mnozi sa tim brojem
+
+	Staticki metod koji za parametre uzima 2 Vektora i vrace novi vektor koji se dobija kao njihov zbir
